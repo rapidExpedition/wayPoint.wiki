@@ -6,6 +6,15 @@ Toward this aim might we best immerse ourselves in the mindset with an underlyin
 
 Chief among the influences behind this publication is the Vorticist<sup id="a1">[1](#f1)</sup> literary magazine, ***BLAST!***<sup id="a2">[2](#f2)</sup>.
 
+```node.js
+ __      ___________________  __________._.
+/  \    /  \______   \      \ \____    /| |
+\   \/\/   /|     ___/   |   \  /     / | |
+ \        / |    |  /    |    \/     /_  \|
+  \__/\  /  |____|  \____|__  /_______ \ __
+       \/                   \/        \/ \/                                           
+```
+
 ---
 
  1. <small id="f1"> https://en.wikipedia.org/wiki/Vorticism </small> [↩](#a1)

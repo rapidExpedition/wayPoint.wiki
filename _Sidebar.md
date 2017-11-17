@@ -11,5 +11,5 @@
 * [[rapiDex]]
   > A verstile prose-centric tool for publishing and collaboration.
 ### ./illum
-* [[WPNZ!]]
+* [[Weaponize]]
 * [[Xenanthropy]]

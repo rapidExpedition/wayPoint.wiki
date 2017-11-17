@@ -47,19 +47,19 @@ Beyond that will we discover that to some degree might those disciplines in whic
  [c5]: https://en.wikipedia.org/wiki/Thesis,_antithesis,_synthesis
 
 <!--
-#TODO:0 A section on *Force* id:5
+#TODO: A section on *Force* id:5
   #NOTE:1 include a reasoning for why and how it is the most fundamental aspect upon which all others rest. id:5
   #NOTE:1 include clarification on the importance of the barbell to this aspect. id:5
   #NOTE:1 include the manner and benefit of shifting focus to *Form* within and beyond training which emphasizes *Force*. id:5
-#TODO:0 A section on *Form* id:7
+#TODO: A section on *Form* id:7
   #NOTE:1 include reasoning as to why and how it is the most essential aspect upon which all others rely. id:7
   #NOTE:1 include a clarification on the importance of stillrings to this aspect. id:7
   #NOTE:1 include the manner and benefit of shifting focus to *Function* within and beyond training which emphasizes *Form*. id:7
-#TODO:0 A section on *Function* id:6
+#TODO: A section on *Function* id:6
   #NOTE:1 include reasoning as to why and how it is the most diagnostic aspect upon which all others are assessed. id:6
   #NOTE:1 include a clarification on the importance of pankration (with strong emphasis on Jiu-Jitsu) to this aspect. id:6
   #NOTE:1 include the manner and benefit of shifting focus back to *Force* within and beyond training which emphasizes *Function*. id:6
-#TODO:0 A discussion of how this cycle should be approached over the course of lifetime (into maturation and later toward and out of one's prime). id:2
-#TODO:0 Some attempt at developing a training regimen which might be implemented beyond the novice level (ideally some approach which might cover a person's entire lifetime as an adult). id:4
+#TODO: A discussion of how this cycle should be approached over the course of lifetime (into maturation and later toward and out of one's prime). id:2
+#TODO: Some attempt at developing a training regimen which might be implemented beyond the novice level (ideally some approach which might cover a person's entire lifetime as an adult). id:4
 #NOTE: don't forget some reference to [phrakture's work](https://github.com/phrakture/phrakture.github.io), as well as consider referencing and iterating some of his program templates for use in this (also not forgetting the [BWF reddit](https://www.reddit.com/r/bodyweightfitness/wiki/kb/recommended_routine), [Starting Strength](https://startingstrength.com/get-started/programs), and [Gracie Combatives](https://www.gracieuniversity.com/course.aspx?enc=vsGdmSaTikLU4BRiE%2fqMwA%3d%3d)) id:22
 -->
