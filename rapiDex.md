@@ -44,6 +44,20 @@ Deploying rapiDex as a device first might seem a bit strange considering that it
 
 Ideally, this would not require any explicit interaction with SSH and could instead all be accomplished locally in command line or on a web interface or a desktop application which would handle SSH automatically or with only minimal user input.  It could have its own sandboxed manner of handling keys, perhaps with some tie-in between identity handling services.  And perhaps every instance of this application in use would more or less replicate the main node (in the manner of an [IPFS cluster](https://github.com/ipfs/ipfs-cluster), for instance) so that everything is backed up in a highly redundant fashion.
 
+## As a publishing platform
+<!-- #NOTE: this is quite likely an extremely important part of the platform and will definitely require a social/commercial layer to transcend each individual instance (those instances being projects, super-projects, documents, books, etc.)
+-->
+
+This should function as a smart-contract enabled publishing platform.  Complete control over pricing strategies as well as connectivity with social platforms for marketing would be available.  The ability to tokenize a book, even retroactively, would be ideal and allow for even more versatile marketing strategies.
+
+## As an archival platform
+<!-- #NOTE: this section is still highly conceptual and probably demands some re-working of the whole project; plus, the very scale of it will require something like [GVFS](http://www.gvfs.io/) to even work at all
+-->
+
+Bots could be used to scrape sites like Wikipedia for the purposes of replication.  The bots could act as users in the platform's social layer and could be paid as they contribute content.  A portion of what the bots collect would be set aside for each new contribution scraped and validated that would be reserved solely for the original Wikipedia contributor, which they could claim by verifying and linking their account to the wallet in some manner.  Additionally, that content could be upvoted by validators for the quality of contribution while poor contributions could go unrewarded and even unvalidated (though archived, perhaps like a branch so that if future edits include that edit, they might be merged if finally validated).
+
+This would partly serve as a means by which rapiDex, as a newer platform, might compete with MediaWiki.  This would also serve as a vandalism-resistant and incentivized fork of Wikipedia which could ultimately be forked as a standalone competitor, while new edits and articles could still be merged from the bot-served fork as desired using some sort of a voting/reputation scheme.  The work of editors on Wikipedia would continue to earn them rewards and reputation on the new fork, which would hopefully incentivize their direct participation in that fork.
+
 
 <!-- #IDEA: this project might have some things to learn from [LightPaper](http://lightpaper.42squares.in/), particularly its [use of notes](http://blog.42squares.in/2015/12/21/introducing-lightpaper-mini/) (though that functionality might be better relegated to something more like a combination of [imdone](https://imdone.io/) and [CriticMarkup](http://criticmarkup.com/)) id:15
   #NOTE: [CriticMarkup](http://criticmarkup.com/) might be better suited to some use of [pubsub](https://ipfs.io/blog/25-pubsub/) id:15
