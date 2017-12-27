@@ -16,15 +16,13 @@
 
 ## ▌▌▌▌▌▌▌▌▌[./hack](hack)
 
- * ### [DPFM](DPFM) `// A standardized format for assembling audio playlists.`
+ * ### [DPFm](DPFm) `// A standardized format for assembling audio playlists.`
 
 ## ▌▌▌▌▌▌▌▌▌[./civ](civ)
 
  * ### [OAI](OAI) `// The Orbital Arbiter Initiative.`
 
  * ### [junctionCommand](junctionCommand)
-
- * ### [GWF](GWF) `// The General Welfare Fund.`
 
 ## ▌▌▌▌▌▌▌▌▌[./mk](mk)
 
