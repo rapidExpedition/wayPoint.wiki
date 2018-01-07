@@ -185,3 +185,6 @@ It should be clear that the intended means inputing a log entry is simply by dra
 However, as the tracker may first come to life on the command line, it could be possible to data through prompts which include tooltips and the ability break from the data's entry to enter comments or captions with a keystroke.
 
 The next step would be standalone app utilizing responsive web design principles (likely using the [Electron Platform](http://electron.atom.io/)).
+
+<!-- #NOTE: this may be of some relevance to this project, or at least to its more lofty and distant ambitions: https://www.martialcodex.com/ ... but it could apparently use some more practical direction
+-->
