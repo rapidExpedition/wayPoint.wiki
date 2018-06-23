@@ -1,0 +1,14 @@
+* Projects
+
+** TODO [[file:orgUp.md][orgUp]] write-up 
+
+orgUp is a proposed markup syntax for bringing all the best features of org-mode into markdown using many of the best additions to markdown from across markdown flavors or other markdown compatible syntaxes.  Furthermore, this syntax should be standardized in some fashion that might lend to widespread adoption, rather than just another standard in a sea of standards; as such, incentivization would perhaps be the best approach--toward good, well thought out standards as well as their adoption across the world of open-source software, for starters (the latter being attainable by way of bounties).  Suffice to say, this will require a DAO, most likely.
+
+Such a syntax would require proof-of-concept for its utility, and the best starting point for this would through emacs where it would stand as a direct alternative to org-mode.  In emacs, it may be developed in tandem with [[file:rapiDex.md][rapiDex]] if that particular project is in fact suited to emacs, but regardless, it should still be developed with its use in rapiDex in mind. 
+
+orgUp should wrap a number of markup syntaxes, to include:
+*** [[https://imdone.io][imdone]] 
+*** [[https://criticmarkup.com][CriticMarkup]]  
+*** [[https://commonmark.org][CommonMark]]  
+*** [[https://github.com/jonschlinkert/gray-matter][gray-matter]] 
+*** [[https://markua.com][Markua]] (which, incidentally, includes [[ https://leanpub.com/markua/read#criticmarkup][CriticMarkup]] and [[https://github.com/dshafik/markua#leaguecommonmark][CommonMark]] elements alongside decent ways of handling [[https://leanpub.com/markua/read#footnotes-and-endnotes][footnotes]] and more extensive elements like [[https://leanpub.com/markua/read#crosslinks][crosslinks]]) 
