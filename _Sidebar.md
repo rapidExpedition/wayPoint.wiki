@@ -1,29 +1,30 @@
-## ▌▌▌▌▌▌▌▌▌[./fit](fit)
-
+## ▌│█║▌║▌║ [./ғiт](fit)
   * ### [fitRep](fitRep) `// A simple, open, and versatile toolset for tracking and analyzing physical training.`
 
   * ### [pranaBindu](pranaBindu) **प्राण बिंदु** `// An approach to formulating a complete and well-rounded physical training regimen with emphasis upon the importance of strength and martial prowess.`
 
-## ▌▌▌▌▌▌▌▌▌[./pub](pub)
+## ▌│█║▌║▌║ [./pυв](pub)
 
  * ### [rapiDex](rapiDex) `// A verstile prose-centric tool for publishing and collaboration.`
 
-## ▌▌▌▌▌▌▌▌▌[./illum](illum)
+## ▌│█║▌║▌║ [./ιllυм](illum)
 
  * ### [Weaponize!](Weaponize)
 
  * ### [Xenanthropy](Xenanthropy)
 
-## ▌▌▌▌▌▌▌▌▌[./hack](hack)
+## ▌│█║▌║▌║ [./нacĸ](hack)
 
  * ### [DPFm](DPFm) `// A standardized format for assembling audio playlists.`
 
-## ▌▌▌▌▌▌▌▌▌[./civ](civ)
+## ▌│█║▌║▌║ [./cιv](civ)
 
  * ### [OAI](OAI) `// The Orbital Arbiter Initiative.`
 
  * ### [junctionCommand](junctionCommand)
 
-## ▌▌▌▌▌▌▌▌▌[./mk](mk)
+## ▌│█║▌║▌║ [./мĸ](mk)
 
  * ### [wayPoint001](wayPoint001)
+
+## ▌│█║▌║▌║ [./αv](av)
