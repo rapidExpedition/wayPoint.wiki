@@ -6,7 +6,7 @@
 > : 3. The boundary between two physically different materials, especially between conductors, semiconductors, or metals.
 > : 4. (nautical) The place where a distributary departs from the main stream.
 > : 5. (radio, television) A point in time between two unrelated consecutive broadcasts.
-> : 6. (computing, Microsoft Windows) A kind of symbolic link to a directory.
+> : 6. (computing) A kind of symbolic link to a directory.
 
 ## In relation to rExpd
 
@@ -16,7 +16,7 @@ That being said, Junction should embody and enact those principles developed wit
 
 ## A physical criterion
 
-The first and most crucial criterion Junction must enforce is that its members engage in a strength-training regimen so long as they wish to remain members.  This would require proof in the form of a training log following the prescribed [fitRep](https://www.rapidexpedition.org/waypoint/fitrep/) syntax standard.  They would be allowed to perform this training in any way they wish but would need to be able to demonstrate a continued increase in total bodily strength--most easily and readily demonstrable under a barbell--or else account for their failure to progress.  Members could be subject to audits--which would only be done with a barbell and with reasonably advanced notice depending on the member's experience level--or interventions--requiring monitored training at regular intervals--or simply suspension if the member demonstrates no will or desire to correct the issue.  Suspensions would then only be overturned by demonstrating that one's training progress has resumed.
+The first and most crucial criterion Junction must enforce is that its members engage in a strength-training regimen so long as they wish to remain members.  This would require proof in the form of a training log, perhaps following the prescribed [fitRep](https://www.rapidexpedition.org/waypoint/fitrep/) syntax standard.  They would be allowed to perform this training in any way they wish but would need to be able to demonstrate a continued increase in total bodily strength--most easily and readily demonstrable under a barbell--or else account for their failure to progress.  Members could be subject to audits--which would only be done with a barbell and with reasonably advanced notice depending on the member's experience level--or interventions--requiring monitored/mentored training at regular intervals--or simply suspension if the member demonstrates no will or desire to correct the issue.  Suspensions would then only be overturned by demonstrating that one's training progress has resumed.
 
 To avoid confusion and difficulty, members should be provided with information available through [rExpd.fit](https://www.rapidexpedition.org/rapidexpedition/fit/) to maximize their chances of success.  Following the [pranaBindu](https://www.rapidexpedition.org/waypoint/pranabindu/) model of articulation, this would consist firstly of basic barbell training which alone would keep a member well within good-standing.
 
@@ -30,15 +30,15 @@ Beyond this, more extracurricular activities could be amended but not required (
 
 Like Franklin's Junto, members of Junction should be required to prepare topics for discussion within the group as well as to prepare an essay on any topic they wish with some regular frequency (resources for writing such an essay would be available through [rExpd.pub](https://www.rapidexpedition.org/rapidexpedition/pub)).  rExpd and its many branches could be seen as guideposts for the subject-matter or even directly inform what subjects might be discussed; however, again, direct engagement with rExpd is not requisite, and so any topic at all could be discussed.
 
-Each group would also be required to maintain a repository containing a log of their activities and whatever else they might wish to record or share.  They would, however, be required to publish at least one of their member's essays with some regularity.  That essay need not be the original and could undergo revision by the group whosoever the author or group might, at their discretion, employ to the task.
+Each group would also be required to maintain a repository containing a log of their activities and whatever else they might wish to record or share.  They would, however, be required to publish at least one of their member's essays with some regularity.  That essay need not be the original and could undergo revision by the group or whosoever the author or group might, at their discretion, employ to the task.
 
-The group would also pick at least one book per year for its members to complete and set aside time to discuss the book at each meeting.  This book would ideally come from a central reading list that they would have opportunity to contribute to if they so desire.  It is advisable, also, that at least one essay in a year be written on that book.
+The group would also select a book at regular intervals for its members to complete and set aside time to discuss at each meeting.  This book would ideally come from a central reading list that they would have opportunity to contribute to if they so desire.  It is advisable, also, that the group or any of its members produce some piece of writing regarding each book throughout reading or upon completion.
 
-The group should also pick a freely or cheaply available online course curriculum to do together once a year.  Resources regarding such courses would be made available through [rExpd.edu](https://www.rapidexpedition.org/rapidexpedition/edu).
+The group should also select a course of study at regular intervals.  Resources regarding such courses would be made available through [rExpd.edu](https://www.rapidexpedition.org/rapidexpedition/edu).
 
 ## Skill-building
 
-Already, most of the group's activities have skill-building aspects, from proper fitness and fighting techniques to bicycle maintenance to writing and publishing.  Nevertheless, regular workshops on other useful skills, or deeper dives into skills already utilized, should be scheduled regularly to develop a more well-rounded and generally competent membership.  These workshops could be lead by the group's own members, or else resources could be pooled in order to book specialists.  If a skill requires regular training (like the requisite Jiu-Jitsu training), it should be trained on a regular basis but on the side and at individual members' discretion (regular meetups at a rifle-range, for instance).
+Already, most of the group's activities have skill-building aspects, from proper fitness and fighting techniques to bicycle maintenance to writing and publishing.  Nevertheless, regular workshops on other useful skills, or deeper dives into skills already utilized, should be scheduled regularly to develop a more well-rounded and generally competent membership.  These workshops could be lead by the group's own members, or else resources could be pooled in order to book experts in such fields.  If a skill requires regular training (like the requisite Jiu-Jitsu training), it should be trained on a regular basis but as an extra-curricular pursuit (regular meetups at a rifle-range, for instance).
 
 Members can either set up shared facilities in order to practice these skills or host workshops, or else they can rent space short-term, but most ideally might they rent or buy space permanently.
 
@@ -46,7 +46,7 @@ Members can either set up shared facilities in order to practice these skills or
 
 The first and most obvious priority for any Junction node would be to acquire training space in which weight-training equipment could be housed and shared.  This space should also at least be large enough for impact matting and for Jiu-Jitsu training to be done on that matting.  Those two things alone should be enough to comfortably facilitate any functional Junction node, but other considerations like bicycle maintenance, Internet access, comfortable conferencing, should also be addressed in the furnishing of such a space.
 
-Such a space would also not be precluded from facilitating other sorts of skill-building which might require equipment to be purchased and made available long-term.
+Such a space would also not be precluded from facilitating other sorts of skill-building which might require equipment to be purchased and made available long-term (various tools and equipment to learn and make use of).
 
 ## junctionCommand
 
@@ -56,9 +56,10 @@ Otherwise would Command act as a hub for all things related to Junction, produci
 
 [c0]: http://www.pbs.org/benfranklin/l3_citizen_networker.html
 
-<!--This would ideally be prerequisite to wayPoint001, as that project would require a core membership to embody and demonstrate the purpose and promise of the whole project. This would be tricky, because Junction would have to begin as co-training club but with an inferred interest in the ideas of rapidExpedition. As such, the club would have to be rather exclusive even though the goal would be to obtain a space for wayPoint001 and eventually open it to the public. Even through all of that would Junction remain exclusive (though recruiting from wayPoint members).
+<!--
+This would ideally be prerequisite to wayPoint001, as that project would require a core membership to embody and demonstrate the purpose and promise of the whole project. This would be tricky, because Junction would have to begin as co-training club but with an inferred interest in the ideas of rapidExpedition. As such, the club would have to be rather exclusive even though the goal would be to obtain a space for wayPoint001 and eventually open it to the public. Even through all of that would Junction remain exclusive (though recruiting from wayPoint members).
 
-This exclusivity would allow Junction to engage freely in more controversial practices, like riflery, which wouldn't be generally available to the public by means of our open membership (basically, we'd have something like a rifle team or shooting club).
+This exclusivity would allow Junction to engage freely in more controversial practices, like riflery, which wouldn't be generally available to the public by means of open membership (basically, we'd have something like a rifle team or shooting club).
 
 -   [Junction](/Junction "wikilink")[7](http://en.wiktionary.org/wiki/junction) (接合) -&gt; a society based on Benjamin Franklin's *Junto*[8](http://en.wikipedia.org/wiki/Junto_(club))[9](http://www.pbs.org/benfranklin/l3_citizen_networker.html) and meant to devise all manner of future driving concepts and ways of putting them into action.
 -->

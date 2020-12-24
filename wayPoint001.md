@@ -2,7 +2,7 @@ This would be the convergence of Junction and wayPoint in which a Junction node 
 
 Theoretically, a wayPoint node could scale and branch much faster and more easily than any co-learning/training space a Junction node might hold, and as such would a Junction node benefit and even find a much larger pool of prospective members to draw from.
 
-In short, the concept here is to create a campus which branches from a place of ideas, into a distilled sort of physicality, then into mechanical materiality, and into the electrical and digital before finally circling back into the realm of pure ideas by the stimulation of such an abundance of resources (to include bodily resources and not to the exclusion of their psychological dimension).
+In short, the concept here is to create a campus which branches from a place of ideas, into a distilled sort of physicality, then into mechanical materiality, and into the electrical and digital before finally circling back into the realm of ideas by the stimulation of such an abundance of resources (to include bodily resources and not to the exclusion of their psychological dimension).
 
 
 <!--
@@ -14,4 +14,5 @@ This would almost immediately lead into CNC and additive manufacturing of comple
 
 From there, we would also develop a co-working space and some recreation-oriented facilities. One idea would be to maintain full-sized VR playspaces, and with that equipment available, we could naturally start moving into virtual and mixed reality development.
 
-On the side of all of this would be our media production facilities which would include sound video as well as graphic design. All of this would be available for projects within wayPoint, about wayPoint, or simply whatever personal projects our members might pursue (firstly, Moonside).
+On the side of all of this would be our media production facilities which would include sound video as well as graphic design. All of this would be available for projects within wayPoint, about wayPoint, or simply whatever personal projects our members might pursue.
+-->

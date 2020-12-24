@@ -20,3 +20,4 @@ This might seem a bit complicated for something as simple as a playlist, but con
 <!--
 #TODO: update this to reflect [new developments and proposed implementation](https://gist.github.com/RMBLRX/06cab21b7999f706124dcb703922858c) id:33
   #NOTE: this is shifting from some vague notion of a markdown syntax to something which actually allows for real and sensible usage, but the trick will be to create an interface (CLI and/or Electron) to expedite the process (which should, interestingly enough, translate over to [fitRep](https://www.rapidexpedition.org/waypoint/fitrep/) quite well) id:32
+-->

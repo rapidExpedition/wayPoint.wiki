@@ -38,13 +38,13 @@ Beyond that will we discover that to some degree might those disciplines in whic
 
 ---
 
- 1. <small id="f1"> A corporeal grounding, though one hardly to the exclusion of the *cerebral* as in the erroneous sense of a mind/body dichotomy, except insofar as what is most squarely in the cerebral (perhaps that which is most appropriately linguistic or narrative or otherwise somehow extraneous to the self as an organism) would land here only on the periphery of our focus. </small> [↩](#a1)
+<sup id="f1"> 1. A corporeal grounding, though one hardly to the exclusion of the *cerebral* as in the erroneous sense of a mind/body dichotomy, except insofar as what is most squarely in the cerebral (perhaps that which is most appropriately linguistic or narrative or otherwise somehow extraneous to the self as an organism) would land here only on the periphery of our focus. [↩](#a1)</sup>
 
- [modusExp]: placeholder
- [c2]: https://g.co/kgs/052LYF
- [c3]: https://en.wikipedia.org/wiki/Bene_Gesserit#Prana-bindu_training_and_the_.22weirding_way.22
- [c4]: https://en.wikipedia.org/wiki/Trichotomy_(philosophy)
- [c5]: https://en.wikipedia.org/wiki/Thesis,_antithesis,_synthesis
+[modusExp]: ../modusExp
+[c2]: https://g.co/kgs/052LYF
+[c3]: https://en.wikipedia.org/wiki/Bene_Gesserit#Prana-bindu_training_and_the_.22weirding_way.22
+[c4]: https://en.wikipedia.org/wiki/Trichotomy_(philosophy)
+[c5]: https://en.wikipedia.org/wiki/Thesis,_antithesis,_synthesis
 
 <!--
 #TODO: A section on *Force* id:5
