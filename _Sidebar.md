@@ -1,30 +1,30 @@
-## ▌│█║▌║▌║ [./ғiт](fit)
-  * ### [fitRep](fitRep) `// A simple, open, and versatile toolset for tracking and analyzing physical training.`
+## ▌│█║▌║▌║ [./ғiт](./fit)
+  * ### [fitRep](./fitRep) `// A simple, open, and versatile toolset for tracking and analyzing physical training.`
 
-  * ### [pranaBindu](pranaBindu) **प्राण बिंदु** `// An approach to formulating a complete and well-rounded physical training regimen with emphasis upon the importance of strength and martial prowess.`
+  * ### [pranaBindu](./pranaBindu) **प्राण बिंदु** `// An approach to formulating a complete and well-rounded physical training regimen with emphasis upon the importance of strength and martial prowess.`
 
-## ▌│█║▌║▌║ [./pυв](pub)
+## ▌│█║▌║▌║ [./pυв](./pub)
 
- * ### [rapiDex](rapiDex) `// A verstile prose-centric tool for publishing and collaboration.`
+ * ### [rapiDex](./rapiDex) `// A verstile prose-centric tool for publishing and collaboration.`
 
-## ▌│█║▌║▌║ [./ιllυм](illum)
+## ▌│█║▌║▌║ [./ιllυм](./illum)
 
- * ### [Weaponize!](Weaponize)
+ * ### [Weaponize!](./Weaponize)
 
- * ### [Xenanthropy](Xenanthropy)
+ * ### [Xenanthropy](./Xenanthropy)
 
-## ▌│█║▌║▌║ [./нacĸ](hack)
+## ▌│█║▌║▌║ [./нacĸ](./hack)
 
- * ### [DPFm](DPFm) `// A standardized format for assembling audio playlists.`
+ * ### [DPFm](./DPFm) `// A standardized format for assembling audio playlists.`
 
-## ▌│█║▌║▌║ [./cιv](civ)
+## ▌│█║▌║▌║ [./cιv](./civ)
 
- * ### [OAI](OAI) `// The Orbital Arbiter Initiative.`
+ * ### [OAI](./OAI) `// The Orbital Arbiter Initiative.`
 
- * ### [junctionCommand](junctionCommand)
+ * ### [junctionCommand](./junctionCommand)
 
-## ▌│█║▌║▌║ [./мĸ](mk)
+## ▌│█║▌║▌║ [./мĸ](./mk)
 
- * ### [wayPoint001](wayPoint001)
+ * ### [wayPoint001](./wayPoint001)
 
-## ▌│█║▌║▌║ [./αv](av)
+## ▌│█║▌║▌║ [./αv](./av)
