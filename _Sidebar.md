@@ -2,7 +2,7 @@
 
  * ###### [OAI](./OAI) `// The Orbital Arbiter Initiative.`
  * #### [junctionCommand](./junctionCommand)
- * ###[freeAssociation](./freeAssociation) `// A material basis of free association toward the consolidation of revolutionary capacity.`
+ * ### [freeAssociation](./freeAssociation) `// A material basis of free association toward the consolidation of revolutionary capacity.`
 
 ## 『 ≪  [./ғiт](./fit)  ≫ 』
   * ##### [fitRep](./fitRep) `// A simple, open, and versatile toolset for tracking and analyzing physical training.`
