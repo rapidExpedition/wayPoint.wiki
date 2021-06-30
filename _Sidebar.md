@@ -27,3 +27,6 @@
 
 ## 『 ≪  [./αv](./av)  ≫ 』
  * ### [sigGen](./sigGen)
+
+## 『 ≪  [./αg](./av)  ≫ 』
+ * ### [aeroCAES](./aeroCAES) `// A limited-case proof-of-concept for MCAES (Micro Compressed Air Energy Storage) as applied to the purpose of aeroponic cultivation.`
